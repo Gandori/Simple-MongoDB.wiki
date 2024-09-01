@@ -34,3 +34,4 @@ Todo
 - [ ] Implement collection.distinct()
 - [ ] Implement collection.rename()
 - [ ] Implement make the name of an index optional
+- [ ] Implement Transactions
