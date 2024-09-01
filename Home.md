@@ -1,36 +1,36 @@
-Features
+Todo
 
-| Feature | Impemented/NotImplemented |
-| - | - |
-| collection.find_one() | Implemented |
-| collection.find_one_with_id() | Implemented |
-| collection.find_one_and_delete() | NotImplemented |
-| collection.find_one_and_replace() | NotImplemented |
-| collection.find_one_and_update() | NotImplemented |
-| collection.find() | Implemented |
-| collection.find_raw_batches() | NotImplemented |
-| collection.insert_one() | Implemented |
-| collection.insert_one() the document param supports pure pydantic model | NotImplemented |
-| collection.insert_many() the documents param supports list of pydantic models | NotImplemented |
-| collection.update_one() | Implemented |
-| collection.update_many() | NotImplemented |
-| collection.delete_one() | Implemented |
-| collection.delete_many() | Implemented |
-| collection.replace_one() | NotImplemented |
-| collection.create_index() | Implemented |
-| collection.create_indexes() | Implemented |
-| collection.drop_index() | NotImplemented |
-| collection.drop_indexes() | NotImplemented |
-| collection.list_indexes() | NotImplemented |
-| collection.create_search_index() | NotImplemented |
-| collection.create_search_indexes() | NotImplemented |
-| collection.drop_search_index() | NotImplemented |
-| collection.list_search_indexes() | NotImplemented |
-| collection.index_information() | NotImplemented |
-| collection.aggregate() | NotImplemented |
-| collection.aggregate_raw_batches() | NotImplemented |
-| collection.count_documents() | Implemented |
-| collection.estimated_document_count() | NotImplemented |
-| collection.bulk_write() | NotImplemented |
-| collection.distinct() | NotImplemented |
-| collection.rename() | NotImplemented |
+- [ ] Implement docs with mkdocs
+- [x] Implement collection.find_one()
+- [x] Implement collection.find_one_with_id()
+- [ ] Implement collection.find_one_and_delete()
+- [ ] Implement collection.find_one_and_replace()
+- [ ] Implement collection.find_one_and_update()
+- [x] Implement collection.find()
+- [ ] Implement collection.find_raw_batches()
+- [x] Implement collection.insert_one()
+- [ ] Implement support for pure pydantic models in collection.insert_one()
+- [ ] Implement support for pure pydantic models in collection.insert_many()
+- [x] Implement collection.update_one()
+- [ ] Implement collection.update_many()
+- [x] Implement collection.delete_one()
+- [x] Implement collection.delete_many()
+- [ ] Implement collection.replace_one()
+- [x] Implement collection.create_index()
+- [x] Implement collection.create_indexes()
+- [ ] Implement collection.drop_index()
+- [ ] Implement collection.drop_indexes()
+- [ ] Implement collection.list_indexes()
+- [ ] Implement collection.create_search_index()
+- [ ] Implement collection.create_search_indexes()
+- [ ] Implement collection.drop_search_index()
+- [ ] Implement collection.list_search_indexes()
+- [ ] Implement collection.index_information()
+- [ ] Implement collection.aggregate()
+- [ ] Implement collection.aggregate_raw_batches()
+- [x] Implement collection.count_documents()
+- [ ] Implement collection.estimated_document_count()
+- [ ] Implement collection.bulk_write()
+- [ ] Implement collection.distinct()
+- [ ] Implement collection.rename()
+- [ ] Implement make the name of an index optional
