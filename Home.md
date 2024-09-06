@@ -33,6 +33,6 @@ Todo
 - [ ] Implement collection.bulk_write()
 - [ ] Implement collection.distinct()
 - [ ] Implement collection.rename()
-- [ ] Implement make the name of an index optional
+- [x] Implement make the name of an index optional
 - [ ] Implement Transactions
 - [ ] Implement index creation in background
