@@ -1,4 +1,4 @@
-Todo
+Features
 
 - [ ] Implement docs with mkdocs
 - [x] Implement collection.find_one()
@@ -18,6 +18,7 @@ Todo
 - [ ] Implement collection.replace_one()
 - [x] Implement collection.create_index()
 - [x] Implement collection.create_indexes()
+- [ ] Implement collection.drop_and_then_create_index()
 - [x] Implement collection.drop_index()
 - [x] Implement collection.drop_indexes()
 - [ ] Implement collection.list_indexes()
